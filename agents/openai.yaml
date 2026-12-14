@@ -1,0 +1,4 @@
+interface:
+  display_name: "theSVG Icons"
+  short_description: "Use all theSVG icons in projects"
+  default_prompt: "Use $thesvg-icons to add theSVG icons to this project."
